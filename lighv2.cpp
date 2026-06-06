@@ -14,8 +14,8 @@
 
 // ===== Device config =====
 const char* LAMP_IP    = "192.168.1.179";
-const char* TOKEN_HEX  = "d1311dcc233072032302d78cda2e6c4a"; // 32-char hex
-const char* DEVICE_DID = "847276450";
+const char* TOKEN_HEX  = "token"; // 32-char hex
+const char* DEVICE_DID = "id";
 // =========================
 // xiaomi.light.lamp31 MIoT property map
 //   siid=2 piid=1  bool          power  (true / false)
